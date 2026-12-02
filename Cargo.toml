@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = [
+    "day01",
+]
+
+[workspace.package]
+edition = "2024"
