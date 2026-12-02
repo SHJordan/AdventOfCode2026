@@ -1,0 +1,58 @@
+# Advent of Code 2026
+
+Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Rust (standard library only), organized as a Cargo workspace.
+
+## Progress
+
+| Day | Puzzle | Solution | Stars |
+| --- | --- | --- | --- |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [`day01/src/main.rs`](day01/src/main.rs) | ⭐⭐ |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [`day02/src/main.rs`](day02/src/main.rs) | ⭐⭐ |
+
+## Workspace Structure
+
+```text
+.
+├── Cargo.toml        # Cargo workspace manifest (Rust 2024 edition)
+├── day01/
+│   ├── Cargo.toml
+│   ├── input.txt     # Puzzle input (gitignored)
+│   └── src/main.rs
+└── day02/
+    ├── Cargo.toml
+    ├── input.txt     # Puzzle input (gitignored)
+    └── src/main.rs
+```
+
+## Usage
+
+### Prerequisites
+
+- Rust toolchain supporting the **2024 edition** (Rust 1.85+).
+
+### Puzzle Inputs
+
+Personal puzzle inputs (`**/input.txt`) are excluded from version control via `.gitignore`. Place each day's input at `dayXX/input.txt` (resolved relative to the crate directory, so commands work from either the workspace root or a day folder), or pass a custom file path as the first argument.
+
+### Running Solutions
+
+```sh
+# Run with the default input file (day01/input.txt)
+cargo run -p day01
+
+# Run with optimizations enabled
+cargo run --release -p day01
+
+# Run with a custom input file
+cargo run -p day01 -- path/to/input.txt
+```
+
+### Running Tests
+
+```sh
+# Run tests for all days
+cargo test
+
+# Run tests for a specific day
+cargo test -p day01
+```
