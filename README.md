@@ -9,6 +9,7 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Ru
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [`day01/src/main.rs`](day01/src/main.rs) | ⭐⭐ |
 | 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [`day02/src/main.rs`](day02/src/main.rs) | ⭐⭐ |
 | 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [`day03/src/main.rs`](day03/src/main.rs) | ⭐⭐ |
+| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [`day04/src/main.rs`](day04/src/main.rs) | ⭐⭐ |
 
 ## Workspace Structure
 
@@ -23,7 +24,11 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Ru
 │   ├── Cargo.toml
 │   ├── input.txt     # Puzzle input (gitignored)
 │   └── src/main.rs
-└── day03/
+├── day03/
+│   ├── Cargo.toml
+│   ├── input.txt     # Puzzle input (gitignored)
+│   └── src/main.rs
+└── day04/
     ├── Cargo.toml
     ├── input.txt     # Puzzle input (gitignored)
     └── src/main.rs
