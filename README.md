@@ -14,6 +14,7 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Ru
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [`day06/src/main.rs`](day06/src/main.rs) | ⭐⭐ |
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | [`day07/src/main.rs`](day07/src/main.rs) | ⭐⭐ |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | [`day08/src/main.rs`](day08/src/main.rs) | ⭐⭐ |
+| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [`day09/src/main.rs`](day09/src/main.rs) | ⭐⭐ |
 
 ## Workspace Structure
 
@@ -48,7 +49,11 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Ru
 │   ├── Cargo.toml
 │   ├── input.txt     # Puzzle input (gitignored)
 │   └── src/main.rs
-└── day08/
+├── day08/
+│   ├── Cargo.toml
+│   ├── input.txt     # Puzzle input (gitignored)
+│   └── src/main.rs
+└── day09/
     ├── Cargo.toml
     ├── input.txt     # Puzzle input (gitignored)
     └── src/main.rs
