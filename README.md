@@ -17,6 +17,7 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Ru
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [`day09/src/main.rs`](day09/src/main.rs) | ⭐⭐ |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | [`day10/src/main.rs`](day10/src/main.rs) | ⭐⭐ |
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [`day11/src/main.rs`](day11/src/main.rs) | ⭐⭐ |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | [`day12/src/main.rs`](day12/src/main.rs) | ⭐⭐ |
 
 ## Workspace Structure
 
@@ -63,7 +64,11 @@ Solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in Ru
 │   ├── Cargo.toml
 │   ├── input.txt     # Puzzle input (gitignored)
 │   └── src/main.rs
-└── day11/
+├── day11/
+│   ├── Cargo.toml
+│   ├── input.txt     # Puzzle input (gitignored)
+│   └── src/main.rs
+└── day12/
     ├── Cargo.toml
     ├── input.txt     # Puzzle input (gitignored)
     └── src/main.rs
